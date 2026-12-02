@@ -28,7 +28,7 @@ dependencies = [
   "pydantic-settings==2.15.0",
   "sentry-sdk[flask]==2.70.0",
   "SQLAlchemy-Mixins==2.0.5",
-  "SQLAlchemy-Utils[password]==0.42.1",
+  "SQLAlchemy-Utils[password]==0.43.0",
   "flask-compress==1.25",
   "flask-static-digest==0.4.1",
   "prometheus-flask-exporter==0.23.2",
