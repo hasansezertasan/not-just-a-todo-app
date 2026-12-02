@@ -42,6 +42,13 @@ LABEL org.opencontainers.image.title="not-just-a-todo-app" \
     org.opencontainers.image.authors="Hasan Sezer Taşan <hasansezertasan@gmail.com>" \
     org.opencontainers.image.base.name="docker.io/library/python:3.14-slim-bookworm"
 
+# Pull Debian security fixes that landed after the base image was built.
+# Trivy fails the scan on any fixed HIGH/CRITICAL OS package, and the
+# upstream python image is not rebuilt for every Debian security update.
+RUN apt-get update \
+    && apt-get upgrade -y --no-install-recommends \
+    && rm -rf /var/lib/apt/lists/*
+
 RUN groupadd --system app \
     && useradd --system --gid app --home-dir /home/app --shell /bin/bash app \
     && mkdir -p /home/app /app/instance \
