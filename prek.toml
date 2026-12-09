@@ -65,11 +65,11 @@ rev = "v0.9.3"
 hooks = [{ id = "taplo-format" }]
 [[repos]]
 repo = "https://github.com/sqlfluff/sqlfluff"
-rev = "4.5.0"
+rev = "4.6.0"
 hooks = [{ id = "sqlfluff-lint" }, { id = "sqlfluff-fix" }]
 [[repos]]
 repo = "https://github.com/astral-sh/uv-pre-commit"
-rev = "0.13.12"
+rev = "0.13.13"
 hooks = [{ id = "uv-lock" }]
 [[repos]]
 repo = "https://github.com/abravalheri/validate-pyproject"
@@ -127,7 +127,7 @@ rev = "v3.22.0"
 hooks = [{ id = "pyupgrade", args = ["--py314-plus"] }]
 [[repos]]
 repo = "https://github.com/djlint/djLint"
-rev = "v1.54.3"
+rev = "v1.54.8"
 hooks = [
   { id = "djlint-reformat-jinja", args = [
     "--configuration=pyproject.toml",
